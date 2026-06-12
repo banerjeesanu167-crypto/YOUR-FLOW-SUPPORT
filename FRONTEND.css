@@ -1,0 +1,454 @@
+*{
+    margin: 0px;
+}
+.Main1{
+    position: relative;
+    width: 100vw;
+    height: 100vh;
+    color: black;
+
+}
+.Mh1 img{
+    position: relative;
+    width: 100vw;
+    height: 100vh;
+}
+.Mh2{
+    position: absolute;
+    color: rgb(235, 99, 122);
+    top: 2vh;
+    left: 9vw;
+    z-index: 5;
+    font-size: 20px;
+}
+.Logo img{
+    position: absolute;
+    z-index:5;
+    width: 20vw;
+    height: 30vh;
+    top: -8vh;
+    left: -13vw;
+}
+.P1{
+    position: absolute;
+    color: black;
+    z-index: 5;
+    top: 20vh;
+    font-size: x-large;
+    font-weight: 500;
+}
+.P2{
+    position: absolute;
+    color: black;
+    z-index: 5;
+    top: 20vh;
+    left: 75vw;
+    font-size: x-large;
+    font-weight:200;
+}
+.Navbar {
+    position: fixed;
+    top: 1vh;
+    right: 0px;
+  background-color: grey;
+  opacity: ;
+  padding: 10px;
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  border-radius: 20px;
+
+}
+
+.Navbar button {
+  background-color: #00bcd4;
+  color: white;
+  border: none;
+  padding: 5px 10px;
+  font-size: 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.Navbar button:hover {
+  background-color: #0097a7;
+  transform: scale(1.05);
+}
+.Main3{
+    position: relative;
+    background-color: black;
+    height: 100vh;
+    width: 100vw;
+}
+/* about */
+     .Main3{
+            position: relative;
+            width: 100vw;
+            height: 100vh;
+            background-color: black;
+        }
+        .Sub21{
+            position: absolute;
+            font-size:large;
+            color: greenyellow;
+            text-align: center;
+            top:10vh;
+            width: 100vw;
+            height: 100vh;
+        }
+        .slide{
+    position:absolute;
+    width:100%;
+    height:100% ;
+    opacity:0;
+    animation: slideshow 12s infinite;
+}
+
+.slide img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    opacity: 0.5;
+}
+
+#Div1{
+    animation-delay:0s;
+}
+
+#Div2{
+    animation-delay:3s;
+}
+
+#Div3{
+    animation-delay:6s;
+}
+
+#Div4{
+    animation-delay:9s;
+}
+
+@keyframes slideshow{
+    0%{
+        opacity:0;
+    }
+    10%{
+        opacity:1;
+    }
+    30%{
+        opacity:1;
+    }
+    40%{
+        opacity:0;
+    }
+    100%{
+        opacity:0;
+    }
+}
+/* MAIN 4 */
+.Main4{
+    position: relative;
+    height: 100vh;
+    width: 100vw;
+    background: linear-gradient(to right, black, rgb(30, 106, 106));
+}
+.Main4 img{
+    width: 50vw;
+    height: 50vh;
+    border-radius: 50%;
+    position: absolute;
+    top: 18vh;
+    left: 25vw;
+}
+.circle1{
+    position: absolute;
+    top: 15vh;
+    left: 10vw;
+    width:15%;
+    height: 30%;
+    border-radius: 50%;
+    background-color:rgb(235, 99, 122);
+    font-size: small;
+    color: white;
+    text-align: center;
+}
+.circle1:hover {
+    transition: all 0.2s ease-in-out;
+    color: white;
+    background: linear-gradient(to right, #00bcd4, rgb(11, 12,15));
+    border: 5px solid black;
+}
+.circle2{
+    position: absolute;
+    bottom: 3vh;
+    left: 10vw;
+    width:15%;
+    height: 30%;
+    border-radius: 50%;
+    background-color: rgb(235, 99, 122);
+      font-size: small;
+    color: white;
+    text-align: center;
+}
+.circle2:hover {
+    transition: all 0.2s ease-in-out;
+    color: white;
+    background: linear-gradient(to right, #00bcd4, rgb(11, 12,15));
+    border: 5px solid black;
+}
+.circle3{
+    position: absolute;
+    bottom: 3vh;
+    left: 43vw;
+    width:15%;
+    height: 30%;
+    border-radius: 50%;
+    background-color: rgb(235, 99, 122);
+     font-size: small;
+    color: white;
+    text-align: center;
+}
+.circle3:hover {
+    transition: all 0.2s ease-in-out;
+    color: white;
+    background: linear-gradient(to right, #00bcd4, rgb(11, 12,15));
+    border: 5px solid black;
+}
+.circle4{
+    position: absolute;
+    bottom: 3vh;
+    right: 10vw;
+    width:15%;
+    height: 30%;
+    border-radius: 50%;
+    background-color: rgb(235, 99, 122);
+    font-size: small;
+    color: white;
+    text-align: center;
+    h1{
+        font-size: small;
+        color: white;
+    }
+    h2{
+        color: white;
+    }
+}
+.circle4:hover {
+    transition: all 0.2s ease-in-out;
+    color: white;
+    background: linear-gradient(to right, #00bcd4, rgb(11, 12,15));
+    border: 5px solid black;
+}
+.circle5{
+    position: absolute;
+    top: 15vh;
+    right: 10vw;
+    width:15%;
+    height: 30%;
+    border-radius: 50%;
+    background-color: rgb(235, 99, 122);
+    font-size: small;
+    color: white;
+    text-align: center;
+}
+.circle5:hover {
+    transition: all 0.2s ease-in-out;
+    color: white;
+    background: linear-gradient(to right, #00bcd4, rgb(11, 12,15));
+    border: 5px solid black;
+}
+.arrow1{
+    position:absolute;
+    width:100px;
+    height:4px;
+    background: white; /* line */
+    top: 42vh;
+    left: 27vw;
+    transform: rotate(-150deg);
+}
+
+.arrow1::after{
+    content:"";
+    position:absolute;
+    right:0;
+    top: -1.3vh;
+
+    width:15px;
+    height:15px;
+
+    border-top:4px solid white;
+    border-right:4px solid white;
+    transform:rotate(50deg);
+}
+.arrow2{
+    position:absolute;
+    width:100px;
+    height:4px;
+    background: white; /* line */
+    bottom: 40vh;
+    left: 27vw;
+    transform: rotate(-210deg);
+
+}
+
+.arrow2::after{
+    content:"";
+    position:absolute;
+    right:0;
+    top: -1.3vh;
+
+    width:15px;
+    height:15px;
+
+    border-top:4px solid white;
+    border-right:4px solid white;
+
+    transform:rotate(50deg);
+}
+.arrow3{
+    position:absolute;
+    width:100px;
+    height:4px;
+    background: white; /* line */
+    top: 40vh;
+    left: 65vw;
+    transform: rotate(-30deg);
+
+}
+
+.arrow3::after{
+    content:"";
+    position:absolute;
+    right:0;
+    top: -1.3vh;
+
+    width:15px;
+    height:15px;
+
+    border-top:4px solid white;
+    border-right:4px solid white;
+
+    transform:rotate(45deg);
+}
+.arrow4{
+    position:absolute;
+    width:100px;
+    height:4px;
+    background: white; /* line */
+    bottom: 40vh;
+    left: 65vw;
+    transform: rotate(35deg);
+
+}
+
+.arrow4::after{
+    content:"";
+    position:absolute;
+    right:0;
+    top: -1.3vh;
+
+    width:15px;
+    height:15px;
+
+    border-top:4px solid white;
+    border-right:4px solid white;
+
+    transform:rotate(50deg);
+}
+.arrow5{
+    position:absolute;
+    width:40px;
+    height:4px;
+    background: white; /* line */
+    bottom: 38vh;
+    left: 49vw;
+    transform: rotate(89deg);
+
+}
+
+.arrow5::after{
+    content:"";
+    position:absolute;
+    right:0;
+    top: -1.3vh;
+
+    width:15px;
+    height:15px;
+
+    border-top:4px solid white;
+    border-right:4px solid white;
+
+    transform:rotate(50deg);
+}
+
+
+.Main5{
+position: relative;
+height:100vh;
+width: 100vw;
+display:flex;
+justify-content:center;
+align-items:center;
+background:linear-gradient(135deg,#ffb6c1,#ffe4e1);
+}
+
+.contact-box{
+position: absolute;
+top: 2vh;
+width:500px;
+background:white;
+padding:40px;
+border-radius:25px;
+box-shadow:0 8px 25px rgba(0,0,0,0.2);
+text-align:center;
+
+}
+
+.logo{
+font-size:35px;
+font-weight:bold;
+color:#ff4d6d;
+margin-bottom:20px;
+}
+
+h2{
+margin-bottom:25px;
+color:#444;
+}
+
+.info{
+
+padding:15px;
+margin:20px 0;
+border-radius:15px;
+background:#fff0f3;
+transition:.5s;
+font-size:18px;
+}
+
+.info:hover{
+
+transform:scale(1.05);
+background:#ffdde5;
+}
+
+.icon{
+
+font-size:25px;
+margin-right:10px;
+}
+.teamLogo{
+    h1{
+        position: absolute;
+        left: 17vw;
+        bottom: -11vh;
+    }
+}
+.teamLogo img{
+    position: absolute;
+    bottom: -20vh;
+    left: 8vw;
+    height:100px;
+    width: 100px;
+}
+

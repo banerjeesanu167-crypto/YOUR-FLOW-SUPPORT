@@ -1,0 +1,58 @@
+.popup{
+    position:absolute;
+    display: none;
+    border: 5px solid black;
+    top: 15vh;
+    transform: translate(-50%);
+    left: 50vw;
+    background-color: rgb(220, 237, 237);
+    padding: 50px 50px;
+    border-radius: 10px;
+    z-index: 5;
+}
+
+input{
+    font-size: large;
+}
+.subbutton1 button{
+    cursor: pointer;
+    position: absolute;
+    left: 8vw;
+    padding: 10px 35px;
+    border-radius: 20px;
+}
+.subbutton1 button:hover{
+    transition: all 0.1s ease-in-out;
+    background-color: black;
+    color: white;
+}
+
+.close{
+    position: absolute;
+    top:0vh;
+    left: 24.7vw;
+    font-size: 25px;
+    cursor: pointer;
+    transition: all 0s ease-in-out;
+}
+.close:hover{
+    color: white;
+    border: 10px solid red;
+    border-radius: 5px;
+    background-color: red;
+    border-width: 2px;
+}
+#sub11{
+    font-family: 'Roboto', sans-serif;
+    font-size: xx-large;
+    position: absolute;
+    left: 9vw;
+    top:2vh;
+}
+
+#sub12{
+    font-size: x-large;
+    font-weight: 50;
+    font-style:normal;
+}
+
